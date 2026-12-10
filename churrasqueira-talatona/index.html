@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Churrasqueira Talatona · Restaurante e grelhados em Talatona, Luanda</title>
+<meta name="description" content="Frango grelhado, picanha, carnes e peixes num espaço elegante e acolhedor em Talatona.">
+<meta property="og:title" content="Churrasqueira Talatona">
+<meta property="og:description" content="Frango grelhado, picanha, carnes e peixes num espaço elegante e acolhedor em Talatona.">
+<meta property="og:image" content="img/hero.jpg">
+<meta name="theme-color" content="#2f5d3a">
+<meta name="robots" content="noindex,nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--marca:#2f5d3a;--escura:#14201a;--creme:#f7f3ea;--tinta:#1c1416;--suave:#6f6266;--linha:#0000001a;
+  --serif:"Fraunces",Georgia,serif;--sans:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);color:var(--tinta);background:var(--creme);line-height:1.55;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit}
+.w{width:min(1120px,100% - 40px);margin-inline:auto}
+
+/* topo */
+.topo{position:absolute;inset:0 0 auto;z-index:5;padding:18px 0 34px;background:linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,0))}
+.topo .w{display:flex;align-items:center;justify-content:space-between}
+.logo{font-family:var(--serif);font-size:20px;color:#fff;text-decoration:none;letter-spacing:-.01em;text-shadow:0 1px 10px rgba(0,0,0,.55)}
+.logo em{color:#e0b96a;font-style:italic}
+.pill{font-size:14px;font-weight:600;text-decoration:none;color:#fff;border:1px solid #ffffff66;padding:9px 16px;border-radius:999px;backdrop-filter:blur(6px);background:#ffffff14}
+
+/* herói */
+.heroi{position:relative;min-height:92svh;display:flex;align-items:flex-end;color:#fff;overflow:hidden}
+.heroi img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 40%}
+.heroi::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#0000 0%,#0000 25%,#14201acc 62%,#14201a 100%)}
+.heroi .w{position:relative;z-index:2;padding:0 0 44px}
+.chip{display:inline-flex;gap:8px;align-items:center;font-size:13px;font-weight:600;background:#ffffff1f;border:1px solid #ffffff33;padding:7px 12px;border-radius:999px;backdrop-filter:blur(6px)}
+.chip b{color:#ffd166}
+h1{font-family:var(--serif);font-weight:500;font-size:clamp(40px,10vw,84px);line-height:.98;letter-spacing:-.025em;margin:16px 0 14px;max-width:12ch}
+h1 em{font-style:italic;color:#e0b96a}
+.heroi p{font-size:17px;max-width:38ch;opacity:.9}
+.acoes{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}
+.btn{display:inline-flex;align-items:center;gap:8px;font-weight:600;font-size:16px;text-decoration:none;padding:15px 22px;border-radius:999px}
+.btn.wa{background:#25d366;color:#062d17}
+.btn.cl{background:#fff;color:var(--tinta)}
+.btn svg{width:20px;height:20px}
+
+/* faixa */
+.faixa{background:var(--escura);color:#fff}
+.faixa .w{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid #ffffff1f}
+.faixa .w>div{padding:18px 0 22px 12px;border-left:1px solid #ffffff1f}
+.faixa .w>div:first-child{border-left:0;padding-left:0}
+.faixa strong{display:block;font-family:var(--serif);font-size:20px;white-space:nowrap;font-weight:500;color:#e0b96a}
+.faixa span{display:block;font-size:12.5px;line-height:1.3;opacity:.75;margin-top:2px}
+
+section{padding:76px 0}
+.kicker{font-size:12px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--marca)}
+h2{font-family:var(--serif);font-weight:500;font-size:clamp(32px,7vw,52px);line-height:1.04;letter-spacing:-.02em;margin:10px 0 28px;max-width:16ch}
+h2 em{font-style:italic;color:var(--marca)}
+
+/* serviços */
+.servicos ul{list-style:none;border-top:1px solid var(--linha)}
+.servicos li{display:grid;grid-template-columns:44px 1fr 40px;gap:12px;align-items:start;padding:22px 0;border-bottom:1px solid var(--linha)}
+.num{font-family:var(--serif);font-style:italic;color:var(--marca);font-size:18px;padding-top:2px}
+.servicos h3{font-size:19px;font-weight:600;letter-spacing:-.01em}
+.servicos p{color:var(--suave);font-size:15px;margin-top:3px}
+.servicos li>a{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;border:1px solid var(--linha);text-decoration:none;color:var(--marca);font-size:18px}
+
+/* galeria */
+.galeria{padding-top:0}
+.trilho{display:grid;grid-auto-flow:column;grid-auto-columns:72%;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 20px 8px;scrollbar-width:none}
+.trilho::-webkit-scrollbar{display:none}
+.trilho figure{scroll-snap-align:start;border-radius:20px;overflow:hidden;aspect-ratio:4/5;background:#0001}
+.trilho img{width:100%;height:100%;object-fit:cover}
+
+/* destaque */
+.destaque{background:#fff}
+.destaque .w{display:grid;gap:28px;align-items:center}
+.destaque img{border-radius:24px;aspect-ratio:16/11;object-fit:cover;width:100%}
+.destaque p{color:var(--suave);font-size:17px;max-width:44ch}
+
+/* avaliações */
+.criticas .lista{display:grid;gap:14px}
+blockquote{background:#fff;border-radius:22px;padding:24px;box-shadow:0 1px 2px #0000000d,0 8px 24px #0000000a}
+.stars{color:#f2a900;letter-spacing:2px;font-size:15px}
+blockquote p{font-family:var(--serif);font-size:19px;line-height:1.4;margin:10px 0 14px;letter-spacing:-.005em}
+cite{font-style:normal;font-size:13px;color:var(--suave);font-weight:500}
+.resumo{display:flex;align-items:baseline;gap:12px;margin:-10px 0 26px;color:var(--suave)}
+.resumo strong{font-family:var(--serif);font-size:44px;font-weight:500;color:var(--tinta)}
+
+/* visita */
+.visita{background:var(--escura);color:#fff}
+.visita h2 em{color:#e0b96a}
+.visita .kicker{color:#e0b96a}
+.visita .w>div{display:grid;gap:26px}
+table{width:100%;border-collapse:collapse;font-size:16px}
+td{padding:13px 0;border-bottom:1px solid #ffffff1f}
+td:last-child{text-align:right;font-weight:600}
+.morada{font-size:17px;opacity:.9;margin:4px 0 16px}
+.mapa{border-radius:22px;overflow:hidden;height:280px;background:#ffffff14}
+.mapa iframe{width:100%;height:100%;border:0;filter:grayscale(.2)}
+.visita .btn.cl{margin-top:4px}
+
+/* final */
+.final{text-align:center;padding:84px 0 110px;background:var(--marca);color:#fff}
+.final h2{margin-inline:auto;max-width:14ch}
+.final h2 em{color:#fff}
+.final p{opacity:.85;margin-bottom:26px}
+footer{background:var(--escura);color:#ffffff99;font-size:13px;text-align:center;padding:22px 0 96px}
+
+.fab{position:fixed;right:16px;bottom:16px;z-index:9;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 8px 24px #0000004d}
+.fab svg{width:30px;height:30px;fill:#fff}
+
+@media(max-width:430px){.faixa strong{font-size:17px}.faixa span{font-size:11.5px}.faixa .w>div{padding-left:10px}}
+@media(min-width:860px){
+  .destaque .w{grid-template-columns:1.2fr 1fr}
+  .criticas .lista{grid-template-columns:repeat(3,1fr)}
+  .visita .w>div{grid-template-columns:1fr 1fr;align-items:start}
+  .trilho{grid-auto-columns:30%;padding-inline:max(20px,calc((100% - 1120px)/2))}
+  .faixa div{padding:26px 0}
+}
+</style>
+</head>
+<body>
+<header class="topo"><div class="w">
+  <a class="logo" href="#">Churrasqueira <em>Talatona</em></a>
+  <a class="pill" href="https://wa.me/244941444222?text=Ol%C3%A1%20Churrasqueira%20Talatona!%20Vi%20o%20vosso%20site%20e%20gostava%20de%20reservar.">Reservar</a>
+</div></header>
+
+<section class="heroi" style="padding:0">
+  <img src="img/hero.jpg" alt="Sala da Churrasqueira Talatona com plantas suspensas">
+  <div class="w">
+    <span class="chip"><b>★ 4,3</b> 412 avaliações no Google</span>
+    <h1>O frango grelhado <em>de que Luanda fala</em>.</h1>
+    <p>Grelhados no ponto, bar completo e um ambiente acolhedor para casais, famílias e amigos.</p>
+    <div class="acoes">
+      <a class="btn wa" href="https://wa.me/244941444222?text=Ol%C3%A1%20Churrasqueira%20Talatona!%20Vi%20o%20vosso%20site%20e%20gostava%20de%20reservar."><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7a11.6 11.6 0 0 1-4.5-4c-.3-.5-1-1.6-1-2.7 0-1.2.6-1.8.9-2 .2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.2-.3.3-.1.6.6 1 1.3 1.6 2.1 2.2.8.5 1.5.8 1.8.9.2.1.4.1.5-.1l.8-.9c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.1.1.6-.1 1.2Z"/></svg>Reservar pelo WhatsApp</a>
+      <a class="btn cl" href="tel:+244941444222">Ligar</a>
+    </div>
+  </div>
+</section>
+
+<div class="faixa"><div class="w">
+  <div><strong>4,3 ★</strong><span>412 avaliações</span></div><div><strong>12h30–23h30</strong><span>todos os dias</span></div><div><strong>Talatona</strong><span>Av. Talatona 1</span></div>
+</div></div>
+
+<section class="servicos"><div class="w">
+  <span class="kicker">Na brasa</span>
+  <h2>O que sai da <em>nossa brasa</em></h2>
+  <ul>
+      <li><span class="num">01</span><div><h3>Frango grelhado</h3><p>A especialidade da casa, com o sabor que faz os clientes voltar.</p></div>
+      <a href="https://wa.me/244941444222?text=Ol%C3%A1!%20Gostava%20de%20saber%20mais%20sobre%3A%20Frango%20grelhado." aria-label="Perguntar sobre Frango grelhado">→</a></li>
+      <li><span class="num">02</span><div><h3>Picanha e carnes</h3><p>Cortes de qualidade, grelhados ao seu gosto.</p></div>
+      <a href="https://wa.me/244941444222?text=Ol%C3%A1!%20Gostava%20de%20saber%20mais%20sobre%3A%20Picanha%20e%20carnes." aria-label="Perguntar sobre Picanha e carnes">→</a></li>
+      <li><span class="num">03</span><div><h3>Peixe grelhado</h3><p>Para quem prefere o mar, sempre bem servido.</p></div>
+      <a href="https://wa.me/244941444222?text=Ol%C3%A1!%20Gostava%20de%20saber%20mais%20sobre%3A%20Peixe%20grelhado." aria-label="Perguntar sobre Peixe grelhado">→</a></li>
+      <li><span class="num">04</span><div><h3>Bar e cocktails</h3><p>Sangrias, cocktails e uma boa selecção de bebidas.</p></div>
+      <a href="https://wa.me/244941444222?text=Ol%C3%A1!%20Gostava%20de%20saber%20mais%20sobre%3A%20Bar%20e%20cocktails." aria-label="Perguntar sobre Bar e cocktails">→</a></li>
+      <li><span class="num">05</span><div><h3>Jantares de grupo</h3><p>Mesas para famílias, aniversários e encontros de amigos.</p></div>
+      <a href="https://wa.me/244941444222?text=Ol%C3%A1!%20Gostava%20de%20saber%20mais%20sobre%3A%20Jantares%20de%20grupo." aria-label="Perguntar sobre Jantares de grupo">→</a></li></ul>
+</div></section>
+
+<section class="galeria">
+  <div class="w"><span class="kicker">O espaço</span><h2>Vem conhecer-nos em <em>Talatona</em></h2></div>
+  <div class="trilho"><figure><img src="img/grelhados.jpg" alt="Tábua de grelhados" loading="lazy"></figure><figure><img src="img/sala.jpg" alt="Sala interior" loading="lazy"></figure><figure><img src="img/sangria.jpg" alt="Sangria de frutos vermelhos" loading="lazy"></figure><figure><img src="img/jardim.jpg" alt="Sala com vista para o jardim" loading="lazy"></figure></div>
+</section>
+
+<section class="destaque"><div class="w">
+  <img src="img/carne.jpg" alt="Prato de carne grelhada" loading="lazy">
+  <div><span class="kicker">Mais do que uma churrasqueira</span><h2>Grelhados com <em>requinte</em></h2><p>Um espaço sofisticado, bem decorado e com música suave, onde a tradição dos grelhados ganha um toque mais refinado.</p></div>
+</div></section>
+
+<section class="criticas"><div class="w">
+  <span class="kicker">Quem já veio</span>
+  <h2>O que dizem os <em>nossos clientes</em></h2>
+  <div class="resumo"><strong>4,3</strong><span>★★★★★ · 412 avaliações no Google</span></div>
+  <div class="lista">
+      <blockquote><div class="stars">★★★★★</div><p>“O melhor lugar para comer frango grelhado em Luanda. Sabor incrível, impossível não querer mais. Ambiente maravilhoso, atmosfera acolhedora…”</p><cite>Zein M · Google</cite></blockquote>
+      <blockquote><div class="stars">★★★★★</div><p>“Um restaurante muito autêntico, que se apresenta mais como um espaço sofisticado do que uma simples churrasqueira. A picanha de alta qualidade foi um destaque.”</p><cite>Jun Amano · Google</cite></blockquote></div>
+</div></section>
+
+<section class="visita"><div class="w">
+  <span class="kicker">Visita-nos</span>
+  <h2>Horário e <em>localização</em></h2>
+  <div>
+    <div>
+      <p class="morada">Av. Talatona 1, Luanda</p>
+      <table><tr><td>Todos os dias</td><td>12:30 – 23:30</td></tr></table>
+      <div class="acoes"><a class="btn cl" href="https://www.google.com/maps/search/?api=1&query=Churrasqueira%20Talatona%20Av.%20Talatona%201%2C%20Luanda">Como chegar</a></div>
+    </div>
+    <div class="mapa"><iframe src="https://maps.google.com/maps?q=Churrasqueira%20Talatona%2C%20Av.%20Talatona%201%2C%20Luanda&z=16&output=embed" loading="lazy" title="Mapa"></iframe></div>
+  </div>
+</div></section>
+
+<section class="final"><div class="w">
+  <h2>Reserve a sua <em>mesa</em></h2>
+  <p>Respondemos pelo WhatsApp: <span style="white-space:nowrap">+244 941 444 222</span></p>
+  <a class="btn cl" href="https://wa.me/244941444222?text=Ol%C3%A1%20Churrasqueira%20Talatona!%20Vi%20o%20vosso%20site%20e%20gostava%20de%20reservar.">Reservar agora</a>
+</div></section>
+
+<footer>© 2026 Churrasqueira Talatona · Av. Talatona 1, Luanda<br><small style="opacity:.7">Pré-visualização preparada por Dálcio Garcia para Churrasqueira Talatona. Ainda não é o site oficial.</small></footer>
+<a class="fab" href="https://wa.me/244941444222?text=Ol%C3%A1%20Churrasqueira%20Talatona!%20Vi%20o%20vosso%20site%20e%20gostava%20de%20reservar." aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7a11.6 11.6 0 0 1-4.5-4c-.3-.5-1-1.6-1-2.7 0-1.2.6-1.8.9-2 .2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.2-.3.3-.1.6.6 1 1.3 1.6 2.1 2.2.8.5 1.5.8 1.8.9.2.1.4.1.5-.1l.8-.9c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.1.1.6-.1 1.2Z"/></svg></a>
+<script>
+// Modo captura (?cap): largura de telemóvel, herói com altura fixa e mapa estático.
+if (location.search.indexOf('cap') > -1) {
+  document.documentElement.style.width = '390px';
+  document.querySelector('.heroi').style.minHeight = '760px';
+  var m = document.querySelector('.mapa'); m.innerHTML = '<div style="height:100%;display:grid;place-items:center;font-weight:600;opacity:.7">📍 Mapa</div>';
+  document.querySelector('.topo').style.width = '390px';
+  document.querySelector('.fab').style.display = 'none';
+}
+</script>
+</body>
+</html>

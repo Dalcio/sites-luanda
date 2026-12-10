@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Cachupa da Tia Alice · Restaurante cabo-verdiano em Estrada da Luz, Lisboa</title>
+<meta name="description" content="Restaurante cabo-verdiano tradicional na Estrada da Luz: cachupa, cozido, caril e pratos do dia.">
+<meta property="og:title" content="Cachupa da Tia Alice">
+<meta property="og:description" content="Restaurante cabo-verdiano tradicional na Estrada da Luz: cachupa, cozido, caril e pratos do dia.">
+<meta property="og:image" content="img/hero.jpg">
+<meta name="theme-color" content="#d9622b">
+<meta name="robots" content="noindex,nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--marca:#d9622b;--escura:#24150e;--creme:#fbf5ec;--tinta:#1c1416;--suave:#6f6266;--linha:#0000001a;
+  --serif:"Fraunces",Georgia,serif;--sans:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);color:var(--tinta);background:var(--creme);line-height:1.55;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit}
+.w{width:min(1120px,100% - 40px);margin-inline:auto}
+
+/* topo */
+.topo{position:absolute;inset:0 0 auto;z-index:5;padding:18px 0 34px;background:linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,0))}
+.topo .w{display:flex;align-items:center;justify-content:space-between}
+.logo{font-family:var(--serif);font-size:20px;color:#fff;text-decoration:none;letter-spacing:-.01em;text-shadow:0 1px 10px rgba(0,0,0,.55)}
+.logo em{color:#f2b33d;font-style:italic}
+.pill{font-size:14px;font-weight:600;text-decoration:none;color:#fff;border:1px solid #ffffff66;padding:9px 16px;border-radius:999px;backdrop-filter:blur(6px);background:#ffffff14}
+
+/* herói */
+.heroi{position:relative;min-height:92svh;display:flex;align-items:flex-end;color:#fff;overflow:hidden}
+.heroi img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 50%}
+.heroi::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#0000 0%,#0000 25%,#24150ecc 62%,#24150e 100%)}
+.heroi .w{position:relative;z-index:2;padding:0 0 44px}
+.chip{display:inline-flex;gap:8px;align-items:center;font-size:13px;font-weight:600;background:#ffffff1f;border:1px solid #ffffff33;padding:7px 12px;border-radius:999px;backdrop-filter:blur(6px)}
+.chip b{color:#ffd166}
+h1{font-family:var(--serif);font-weight:500;font-size:clamp(40px,10vw,84px);line-height:.98;letter-spacing:-.025em;margin:16px 0 14px;max-width:12ch}
+h1 em{font-style:italic;color:#f2b33d}
+.heroi p{font-size:17px;max-width:38ch;opacity:.9}
+.acoes{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}
+.btn{display:inline-flex;align-items:center;gap:8px;font-weight:600;font-size:16px;text-decoration:none;padding:15px 22px;border-radius:999px}
+.btn.wa{background:#25d366;color:#062d17}
+.btn.cl{background:#fff;color:var(--tinta)}
+.btn svg{width:20px;height:20px}
+
+/* faixa */
+.faixa{background:var(--escura);color:#fff}
+.faixa .w{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid #ffffff1f}
+.faixa .w>div{padding:18px 0 22px 12px;border-left:1px solid #ffffff1f}
+.faixa .w>div:first-child{border-left:0;padding-left:0}
+.faixa strong{display:block;font-family:var(--serif);font-size:20px;white-space:nowrap;font-weight:500;color:#f2b33d}
+.faixa span{display:block;font-size:12.5px;line-height:1.3;opacity:.75;margin-top:2px}
+
+section{padding:76px 0}
+.kicker{font-size:12px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--marca)}
+h2{font-family:var(--serif);font-weight:500;font-size:clamp(32px,7vw,52px);line-height:1.04;letter-spacing:-.02em;margin:10px 0 28px;max-width:16ch}
+h2 em{font-style:italic;color:var(--marca)}
+
+/* serviços */
+.servicos ul{list-style:none;border-top:1px solid var(--linha)}
+.servicos li{display:grid;grid-template-columns:44px 1fr 40px;gap:12px;align-items:start;padding:22px 0;border-bottom:1px solid var(--linha)}
+.num{font-family:var(--serif);font-style:italic;color:var(--marca);font-size:18px;padding-top:2px}
+.servicos h3{font-size:19px;font-weight:600;letter-spacing:-.01em}
+.servicos p{color:var(--suave);font-size:15px;margin-top:3px}
+.servicos li>a{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;border:1px solid var(--linha);text-decoration:none;color:var(--marca);font-size:18px}
+
+/* galeria */
+.galeria{padding-top:0}
+.trilho{display:grid;grid-auto-flow:column;grid-auto-columns:72%;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 20px 8px;scrollbar-width:none}
+.trilho::-webkit-scrollbar{display:none}
+.trilho figure{scroll-snap-align:start;border-radius:20px;overflow:hidden;aspect-ratio:4/5;background:#0001}
+.trilho img{width:100%;height:100%;object-fit:cover}
+
+/* destaque */
+.destaque{background:#fff}
+.destaque .w{display:grid;gap:28px;align-items:center}
+.destaque img{border-radius:24px;aspect-ratio:16/11;object-fit:cover;width:100%}
+.destaque p{color:var(--suave);font-size:17px;max-width:44ch}
+
+/* avaliações */
+.criticas .lista{display:grid;gap:14px}
+blockquote{background:#fff;border-radius:22px;padding:24px;box-shadow:0 1px 2px #0000000d,0 8px 24px #0000000a}
+.stars{color:#f2a900;letter-spacing:2px;font-size:15px}
+blockquote p{font-family:var(--serif);font-size:19px;line-height:1.4;margin:10px 0 14px;letter-spacing:-.005em}
+cite{font-style:normal;font-size:13px;color:var(--suave);font-weight:500}
+.resumo{display:flex;align-items:baseline;gap:12px;margin:-10px 0 26px;color:var(--suave)}
+.resumo strong{font-family:var(--serif);font-size:44px;font-weight:500;color:var(--tinta)}
+
+/* visita */
+.visita{background:var(--escura);color:#fff}
+.visita h2 em{color:#f2b33d}
+.visita .kicker{color:#f2b33d}
+.visita .w>div{display:grid;gap:26px}
+table{width:100%;border-collapse:collapse;font-size:16px}
+td{padding:13px 0;border-bottom:1px solid #ffffff1f}
+td:last-child{text-align:right;font-weight:600}
+.morada{font-size:17px;opacity:.9;margin:4px 0 16px}
+.mapa{border-radius:22px;overflow:hidden;height:280px;background:#ffffff14}
+.mapa iframe{width:100%;height:100%;border:0;filter:grayscale(.2)}
+.visita .btn.cl{margin-top:4px}
+
+/* final */
+.final{text-align:center;padding:84px 0 110px;background:var(--marca);color:#fff}
+.final h2{margin-inline:auto;max-width:14ch}
+.final h2 em{color:#fff}
+.final p{opacity:.85;margin-bottom:26px}
+footer{background:var(--escura);color:#ffffff99;font-size:13px;text-align:center;padding:22px 0 96px}
+
+.fab{position:fixed;right:16px;bottom:16px;z-index:9;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 8px 24px #0000004d}
+.fab svg{width:30px;height:30px;fill:#fff}
+
+@media(max-width:430px){.faixa strong{font-size:17px}.faixa span{font-size:11.5px}.faixa .w>div{padding-left:10px}}
+@media(min-width:860px){
+  .destaque .w{grid-template-columns:1.2fr 1fr}
+  .criticas .lista{grid-template-columns:repeat(3,1fr)}
+  .visita .w>div{grid-template-columns:1fr 1fr;align-items:start}
+  .trilho{grid-auto-columns:30%;padding-inline:max(20px,calc((100% - 1120px)/2))}
+  .faixa div{padding:26px 0}
+}
+</style>
+</head>
+<body>
+<header class="topo"><div class="w">
+  <a class="logo" href="#">Cachupa <em>da Tia Alice</em></a>
+  <a class="pill" href="https://wa.me/351963164253?text=Ol%C3%A1%20Cachupa%20da%20Tia%20Alice!%20Vi%20o%20vosso%20site%20e%20gostava%20de%20reservar.">Reservar</a>
+</div></header>
+
+<section class="heroi" style="padding:0">
+  <img src="img/hero.jpg" alt="Cachupa da Tia Alice">
+  <div class="w">
+    <span class="chip"><b>★ 4,5</b> 1210 avaliações no Google</span>
+    <h1>A cachupa <em>de sempre</em>, em Lisboa.</h1>
+    <p>Cozinha cabo-verdiana tradicional, doses generosas e preços amigos, ao almoço, todos os dias.</p>
+    <div class="acoes">
+      <a class="btn wa" href="https://wa.me/351963164253?text=Ol%C3%A1%20Cachupa%20da%20Tia%20Alice!%20Vi%20o%20vosso%20site%20e%20gostava%20de%20reservar."><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7a11.6 11.6 0 0 1-4.5-4c-.3-.5-1-1.6-1-2.7 0-1.2.6-1.8.9-2 .2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.2-.3.3-.1.6.6 1 1.3 1.6 2.1 2.2.8.5 1.5.8 1.8.9.2.1.4.1.5-.1l.8-.9c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.1.1.6-.1 1.2Z"/></svg>Reservar pelo WhatsApp</a>
+      <a class="btn cl" href="tel:+351963164253">Ligar</a>
+    </div>
+  </div>
+</section>
+
+<div class="faixa"><div class="w">
+  <div><strong>4,5 ★</strong><span>1210 avaliações</span></div><div><strong>12h–15h</strong><span>todos os dias</span></div><div><strong>Lisboa</strong><span>Estrada da Luz</span></div>
+</div></div>
+
+<section class="servicos"><div class="w">
+  <span class="kicker">Da nossa cozinha</span>
+  <h2>Pratos com <em>sabor de casa</em></h2>
+  <ul>
+      <li><span class="num">01</span><div><h3>Cachupa</h3><p>Tradicional ou refogada, a estrela da casa.</p></div>
+      <a href="https://wa.me/351963164253?text=Ol%C3%A1!%20Gostava%20de%20saber%20mais%20sobre%3A%20Cachupa." aria-label="Perguntar sobre Cachupa">→</a></li>
+      <li><span class="num">02</span><div><h3>Cozido</h3><p>Generoso e bem temperado, como se faz em casa.</p></div>
+      <a href="https://wa.me/351963164253?text=Ol%C3%A1!%20Gostava%20de%20saber%20mais%20sobre%3A%20Cozido." aria-label="Perguntar sobre Cozido">→</a></li>
+      <li><span class="num">03</span><div><h3>Favas com entrecosto</h3><p>Um clássico que os clientes não esquecem.</p></div>
+      <a href="https://wa.me/351963164253?text=Ol%C3%A1!%20Gostava%20de%20saber%20mais%20sobre%3A%20Favas%20com%20entrecosto." aria-label="Perguntar sobre Favas com entrecosto">→</a></li>
+      <li><span class="num">04</span><div><h3>Caril de frango</h3><p>Saboroso e reconfortante.</p></div>
+      <a href="https://wa.me/351963164253?text=Ol%C3%A1!%20Gostava%20de%20saber%20mais%20sobre%3A%20Caril%20de%20frango." aria-label="Perguntar sobre Caril de frango">→</a></li>
+      <li><span class="num">05</span><div><h3>Sobremesas</h3><p>Pudim, mousse de kamoka e outros doces da casa.</p></div>
+      <a href="https://wa.me/351963164253?text=Ol%C3%A1!%20Gostava%20de%20saber%20mais%20sobre%3A%20Sobremesas." aria-label="Perguntar sobre Sobremesas">→</a></li></ul>
+</div></section>
+
+<section class="galeria">
+  <div class="w"><span class="kicker">O espaço</span><h2>Vem conhecer-nos em <em>Estrada da Luz</em></h2></div>
+  <div class="trilho"><figure><img src="img/pratos.jpg" alt="Cachupa e feijoada" loading="lazy"></figure><figure><img src="img/sopa.jpg" alt="Sopa de entrada com pão e azeitonas" loading="lazy"></figure><figure><img src="img/arroz.jpg" alt="Prato com salada" loading="lazy"></figure><figure><img src="img/fachada.jpg" alt="Entrada do restaurante" loading="lazy"></figure></div>
+</section>
+
+<section class="destaque"><div class="w">
+  <img src="img/quadro.jpg" alt="Quadro com os pratos do dia" loading="lazy">
+  <div><span class="kicker">Menu do dia</span><h2>Simples, autêntico e <em>acessível</em></h2><p>Um restaurante tradicional, sem pretensões, com serviço rápido e simpático e um menu do dia que muda todos os dias.</p></div>
+</div></section>
+
+<section class="criticas"><div class="w">
+  <span class="kicker">Quem já veio</span>
+  <h2>O que dizem os <em>nossos clientes</em></h2>
+  <div class="resumo"><strong>4,5</strong><span>★★★★★ · 1210 avaliações no Google</span></div>
+  <div class="lista">
+      <blockquote><div class="stars">★★★★★</div><p>“Este restaurante tranquilo oferece um serviço rápido e simpático. A comida é deliciosa, com destaque para a cachupa (tradicional e refogada), o cozido, as favas com entrecosto e o caril de frango.”</p><cite>Baltazar Lizardo · Google</cite></blockquote>
+      <blockquote><div class="stars">★★★★★</div><p>“Super recomendo, a comida estava saborosa, as doses são generosas e o preco esta super ok”</p><cite>Andreia Lopes · Google</cite></blockquote>
+      <blockquote><div class="stars">★★★★★</div><p>“Sem qualquer expetativa e não é que adorei. Simplesmente divinal. Uma experiência a repetir.”</p><cite>Luis Pereira · Google</cite></blockquote></div>
+</div></section>
+
+<section class="visita"><div class="w">
+  <span class="kicker">Visita-nos</span>
+  <h2>Horário e <em>localização</em></h2>
+  <div>
+    <div>
+      <p class="morada">Estrada da Luz 98, 1600-141 Lisboa</p>
+      <table><tr><td>Todos os dias</td><td>12:00 – 15:00</td></tr></table>
+      <div class="acoes"><a class="btn cl" href="https://www.google.com/maps/search/?api=1&query=Cachupa%20da%20Tia%20Alice%20Estrada%20da%20Luz%2098%2C%201600-141%20Lisboa">Como chegar</a></div>
+    </div>
+    <div class="mapa"><iframe src="https://maps.google.com/maps?q=Cachupa%20da%20Tia%20Alice%2C%20Estrada%20da%20Luz%2098%2C%201600-141%20Lisboa&z=16&output=embed" loading="lazy" title="Mapa"></iframe></div>
+  </div>
+</div></section>
+
+<section class="final"><div class="w">
+  <h2>Venha provar a <em>cachupa</em></h2>
+  <p>Respondemos pelo WhatsApp: <span style="white-space:nowrap">+351 963 164 253</span></p>
+  <a class="btn cl" href="https://wa.me/351963164253?text=Ol%C3%A1%20Cachupa%20da%20Tia%20Alice!%20Vi%20o%20vosso%20site%20e%20gostava%20de%20reservar.">Reservar agora</a>
+</div></section>
+
+<footer>© 2026 Cachupa da Tia Alice · Estrada da Luz 98, 1600-141 Lisboa<br><small style="opacity:.7">Pré-visualização preparada por Dálcio Garcia para Cachupa da Tia Alice. Ainda não é o site oficial.</small></footer>
+<a class="fab" href="https://wa.me/351963164253?text=Ol%C3%A1%20Cachupa%20da%20Tia%20Alice!%20Vi%20o%20vosso%20site%20e%20gostava%20de%20reservar." aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7a11.6 11.6 0 0 1-4.5-4c-.3-.5-1-1.6-1-2.7 0-1.2.6-1.8.9-2 .2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.2-.3.3-.1.6.6 1 1.3 1.6 2.1 2.2.8.5 1.5.8 1.8.9.2.1.4.1.5-.1l.8-.9c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.1.1.6-.1 1.2Z"/></svg></a>
+<script>
+// Modo captura (?cap): largura de telemóvel, herói com altura fixa e mapa estático.
+if (location.search.indexOf('cap') > -1) {
+  document.documentElement.style.width = '390px';
+  document.querySelector('.heroi').style.minHeight = '760px';
+  var m = document.querySelector('.mapa'); m.innerHTML = '<div style="height:100%;display:grid;place-items:center;font-weight:600;opacity:.7">📍 Mapa</div>';
+  document.querySelector('.topo').style.width = '390px';
+  document.querySelector('.fab').style.display = 'none';
+}
+</script>
+</body>
+</html>
