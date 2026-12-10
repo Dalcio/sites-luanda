@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="pt"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Menu · Don's &amp; Mamma's</title><meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#151515">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Inter,system-ui,sans-serif;background:#f7f3ee;color:#1d1b19;padding-bottom:96px}
+header{position:relative;height:230px;color:#fff;display:flex;align-items:flex-end;padding:20px;
+  background:linear-gradient(180deg,rgba(0,0,0,.15),rgba(0,0,0,.8)),url(../dons-mammas/img/prato.jpg) center/cover}
+header h1{font-family:Fraunces,serif;font-size:34px;line-height:1.05}
+header h1 em{font-style:normal;color:#f4c542}
+header p{font-size:14px;opacity:.9;margin-top:6px}
+.tabs{position:sticky;top:0;z-index:5;display:flex;gap:8px;overflow-x:auto;padding:12px 16px;background:#151515;scrollbar-width:none}
+.tabs a{flex:none;color:#fff;text-decoration:none;font-size:14px;font-weight:600;padding:8px 14px;border-radius:99px;background:rgba(255,255,255,.1)}
+.tabs a:first-child{background:#c8202f}
+section{padding:22px 16px 4px}
+h2{font-family:Fraunces,serif;font-size:24px;margin-bottom:4px}
+.nota{font-size:13px;color:#6b645d;margin-bottom:6px}
+ul{list-style:none}
+li{display:flex;gap:12px;align-items:center;padding:14px 0;border-bottom:1px solid #e7dfd5}
+.txt{flex:1}
+h3{font-size:16px;font-weight:600}
+.tag{font-size:11px;color:#c8202f;font-weight:700;white-space:nowrap}
+li p{font-size:13px;color:#6b645d;margin:3px 0 5px;line-height:1.4}
+li strong{font-size:15px;color:#c8202f}
+.qt{display:flex;align-items:center;gap:6px}
+.qt button{width:34px;height:34px;border-radius:50%;border:0;font-size:20px;line-height:1;background:#151515;color:#fff}
+.qt .menos{background:#e7dfd5;color:#1d1b19;visibility:hidden}
+.qt output{min-width:16px;text-align:center;font-weight:700;visibility:hidden}
+li.tem .menos,li.tem output{visibility:visible}
+.pedido{position:fixed;left:12px;right:12px;bottom:12px;z-index:9;display:flex;align-items:center;justify-content:space-between;gap:12px;
+  padding:14px 18px;border-radius:16px;background:#1f8f4e;color:#fff;text-decoration:none;font-weight:700;box-shadow:0 10px 30px rgba(0,0,0,.25)}
+.pedido small{display:block;font-weight:500;opacity:.85;font-size:12px}
+.pedido.vazio{background:#151515}
+footer{padding:26px 16px;font-size:13px;color:#6b645d;text-align:center}
+</style></head><body>
+<header><div><h1>Don's <em>&amp; Mamma's</em></h1><p>Talatona, em frente ao Belas Shopping · 7h–00h</p></div></header>
+<nav class="tabs"><a href="#s0">Shawarma</a><a href="#s1">Fajitas</a><a href="#s2">Carne fumada</a></nav>
+
+  <section id="s0">
+    <h2>Shawarma</h2>
+    <ul>
+      <li data-n="Shawarma de frango (sandes)" data-p="6000">
+        <div class="txt"><h3>Shawarma de frango (sandes)</h3><p>Frango, molho de alho, pickles e batata frita.</p>
+          <strong>6 000 Kz</strong></div>
+        <div class="qt"><button class="menos" aria-label="Tirar">−</button><output>0</output><button class="mais" aria-label="Juntar">+</button></div>
+      </li>
+      <li data-n="Shawarma de carne (sandes)" data-p="6000">
+        <div class="txt"><h3>Shawarma de carne (sandes)</h3><p>Carne, pickles, salsa, cebola e molho tarator.</p>
+          <strong>6 000 Kz</strong></div>
+        <div class="qt"><button class="menos" aria-label="Tirar">−</button><output>0</output><button class="mais" aria-label="Juntar">+</button></div>
+      </li>
+      <li data-n="Shawarma de frango (prato)" data-p="16000">
+        <div class="txt"><h3>Shawarma de frango (prato)</h3><p>Com pickles, batata frita e molho de alho.</p>
+          <strong>16 000 Kz</strong></div>
+        <div class="qt"><button class="menos" aria-label="Tirar">−</button><output>0</output><button class="mais" aria-label="Juntar">+</button></div>
+      </li>
+      <li data-n="Shawarma de carne (prato)" data-p="16000">
+        <div class="txt"><h3>Shawarma de carne (prato)</h3><p>Com batata frita, pickles e molho tarator.</p>
+          <strong>16 000 Kz</strong></div>
+        <div class="qt"><button class="menos" aria-label="Tirar">−</button><output>0</output><button class="mais" aria-label="Juntar">+</button></div>
+      </li>
+      <li data-n="Markook de frango" data-p="18000">
+        <div class="txt"><h3>Markook de frango <span class="tag">★ da casa</span></h3><p>Shawarma em pão markook, com batata frita, pickles e molho de alho.</p>
+          <strong>18 000 Kz</strong></div>
+        <div class="qt"><button class="menos" aria-label="Tirar">−</button><output>0</output><button class="mais" aria-label="Juntar">+</button></div>
+      </li>
+      <li data-n="Markook de carne" data-p="18000">
+        <div class="txt"><h3>Markook de carne</h3><p>Shawarma em pão markook, com batata frita, pickles e molho.</p>
+          <strong>18 000 Kz</strong></div>
+        <div class="qt"><button class="menos" aria-label="Tirar">−</button><output>0</output><button class="mais" aria-label="Juntar">+</button></div>
+      </li>
+    </ul>
+  </section>
+  <section id="s1">
+    <h2>Fajitas</h2><p class="nota">Servidas com tortilhas, batata frita, sour cream e guacamole.</p>
+    <ul>
+      <li data-n="Fajita de frango" data-p="13000">
+        <div class="txt"><h3>Fajita de frango</h3><p>Frango, cebola e pimento verde.</p>
+          <strong>13 000 Kz</strong></div>
+        <div class="qt"><button class="menos" aria-label="Tirar">−</button><output>0</output><button class="mais" aria-label="Juntar">+</button></div>
+      </li>
+      <li data-n="Fajita de carne" data-p="14000">
+        <div class="txt"><h3>Fajita de carne</h3><p>Carne, cebola e pimento verde.</p>
+          <strong>14 000 Kz</strong></div>
+        <div class="qt"><button class="menos" aria-label="Tirar">−</button><output>0</output><button class="mais" aria-label="Juntar">+</button></div>
+      </li>
+      <li data-n="Fajita de camarão" data-p="17000">
+        <div class="txt"><h3>Fajita de camarão <span class="tag">★ da casa</span></h3><p>Camarão, cebola e pimento verde.</p>
+          <strong>17 000 Kz</strong></div>
+        <div class="qt"><button class="menos" aria-label="Tirar">−</button><output>0</output><button class="mais" aria-label="Juntar">+</button></div>
+      </li>
+    </ul>
+  </section>
+  <section id="s2">
+    <h2>Carne fumada</h2><p class="nota">16 horas no fumeiro.</p>
+    <ul>
+      <li data-n="Hambúrguer de carne fumada" data-p="12000">
+        <div class="txt"><h3>Hambúrguer de carne fumada</h3><p>Alface, pickles e molho barbecue.</p>
+          <strong>12 000 Kz</strong></div>
+        <div class="qt"><button class="menos" aria-label="Tirar">−</button><output>0</output><button class="mais" aria-label="Juntar">+</button></div>
+      </li>
+      <li data-n="Prato de carne fumada" data-p="35000">
+        <div class="txt"><h3>Prato de carne fumada <span class="tag">★ da casa</span></h3><p>Arroz, salada, molho barbecue, molho picante e temperos.</p>
+          <strong>35 000 Kz</strong></div>
+        <div class="qt"><button class="menos" aria-label="Tirar">−</button><output>0</output><button class="mais" aria-label="Juntar">+</button></div>
+      </li>
+      <li data-n="Carne fumada · 1 kg" data-p="100000">
+        <div class="txt"><h3>Carne fumada · 1 kg</h3><p>Para partilhar: salada, arroz, molho barbecue e molho picante.</p>
+          <strong>100 000 Kz</strong></div>
+        <div class="qt"><button class="menos" aria-label="Tirar">−</button><output>0</output><button class="mais" aria-label="Juntar">+</button></div>
+      </li>
+    </ul>
+  </section>
+<footer>Preços em kwanzas. Pedidos e reservas pelo WhatsApp.</footer>
+<a class="pedido vazio" id="pedido" href="https://wa.me/244959022023"><span><small id="itens">Toque em + para escolher</small><span id="total">Fazer pedido</span></span><span>WhatsApp →</span></a>
+<script>
+const nome="Don's & Mamma's",num='244959022023',fmt=v=>String(v).replace(/\B(?=(\d{3})+(?!\d))/g,' ')+' Kz';
+const linhas=[...document.querySelectorAll('li[data-p]')];
+function act(){let t=0,n=0,txt=[];for(const l of linhas){const q=+l.dataset.q||0;l.classList.toggle('tem',q>0);l.querySelector('output').textContent=q;
+ if(q){t+=q*l.dataset.p;n+=q;txt.push(q+'x '+l.dataset.n)}}
+ const a=document.getElementById('pedido');a.classList.toggle('vazio',!n);
+ document.getElementById('itens').textContent=n?n+(n>1?' artigos':' artigo'):'Toque em + para escolher';
+ document.getElementById('total').textContent=n?'Pedir · '+fmt(t):'Fazer pedido';
+ a.href='https://wa.me/'+num+'?text='+encodeURIComponent(n?'Olá '+nome+'! Gostava de pedir:\n'+txt.join('\n')+'\nTotal: '+fmt(t):'Olá '+nome+'! Gostava de fazer um pedido.')}
+for(const l of linhas){l.querySelector('.mais').onclick=()=>{l.dataset.q=(+l.dataset.q||0)+1;act()};
+ l.querySelector('.menos').onclick=()=>{l.dataset.q=Math.max(0,(+l.dataset.q||0)-1);act()}}
+act();
+</script></body></html>
